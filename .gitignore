@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory (for testing)
+coverage/
+
+# Build output
+dist/
+build/
+
+# IDE & editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# TypeScript build files (if you use TS)
+*.tsbuildinfo
+
+# Optional: lock files (if you don’t want them in repo)
+# package-lock.json
+# yarn.lock
